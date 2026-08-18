@@ -99,8 +99,7 @@ objects:
       - protocol: TCP
         port: 8080
     - from:
-      - namespaceSelector: {}
-        podSelector:
+      - podSelector:
           matchLabels:
             app.kubernetes.io/name: prometheus
       ports:
